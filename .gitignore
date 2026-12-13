@@ -1,3 +1,20 @@
-# Build outputs
+# Compiled executables
 ml-visualizer
 vector2_playground
+
+# Object files
+*.o
+*.obj
+
+# Build directories
+build/
+dist/
+
+# Debug files
+core
+core.*
+
+# Editor temporary files
+*.swp
+*.swo
+
