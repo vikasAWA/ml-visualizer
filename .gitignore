@@ -1,6 +1,6 @@
 # Compiled executables
-ml-visualizer
-vector2_playground
+/ml-visualizer
+/vector2_playground
 
 # Object files
 *.o
@@ -11,8 +11,8 @@ build/
 dist/
 
 # Debug files
-core
-core.*
+/core
+/core.*
 
 # Editor temporary files
 *.swp

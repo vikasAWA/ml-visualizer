@@ -9,7 +9,8 @@ PLAYGROUND = vector2_playground
 SRC = src/main.c src/math/vector2.c
 
 PLAYGROUND_SRC = examples/vector2_playground/main.c \
-	src/math/vector2.c
+	src/math/vector2.c \
+	src/core/app.c
 
 build:
 		$(CC) $(CFLAGS) $(SRC) -o $(TARGET) $(LIBS)
